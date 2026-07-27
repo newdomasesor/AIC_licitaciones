@@ -1,0 +1,49 @@
+{
+  "_instrucciones": "Edita esta lista libremente. 'rubros' son palabras/frases clave (en minúsculas, sin tildes de preferencia) que se buscarán dentro del texto completo de cada llamado a concurso. Un cliente 'matchea' si CUALQUIERA de sus rubros aparece en el texto del llamado. Agrega tantos clientes y rubros como necesites.",
+  "clientes": [
+    {
+      "nombre": "JS Trading C.A.",
+      "rubros": [
+        "mantenimiento",
+        "aire acondicionado",
+        "climatizacion",
+        "suministro de equipos",
+        "insumos industriales",
+        "comercializacion"
+      ]
+    },
+    {
+      "nombre": "Construcciones y Servicios Mene Grande C.A.",
+      "rubros": [
+        "construccion",
+        "obra civil",
+        "mantenimiento de infraestructura",
+        "reparacion",
+        "remodelacion",
+        "edificaciones"
+      ]
+    },
+    {
+      "nombre": "Valecillos C.A.",
+      "rubros": [
+        "suministro",
+        "materiales de construccion",
+        "ferreteria",
+        "equipos industriales"
+      ]
+    },
+    {
+      "nombre": "Bearings Occidente C.A.",
+      "rubros": [
+        "rodamientos",
+        "sellos mecanicos",
+        "sellos",
+        "rodamiento",
+        "repuestos industriales",
+        "bombas",
+        "actuadores",
+        "valvulas"
+      ]
+    }
+  ]
+}
