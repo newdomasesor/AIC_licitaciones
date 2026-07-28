@@ -33,6 +33,11 @@ export default async function handler(req, res) {
     });
   } catch (err) {
     console.error("Error en check diario de licitaciones:", err);
-    return res.status(500).json({ ok: false, error: err.message });
+    return res.status(500).json({
+      ok: false,
+      error: err.message,
+      causa: err.cause ? String(err.cause.message || err.cause) : null,
+      codigo: err.cause?.code || err.code || null,
+    });
   }
 }
